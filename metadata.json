@@ -1,0 +1,8 @@
+{
+  "formatVersion": 1,
+  "name": "ant",
+  "version": "0.1.0",
+  "summary": "ReqPack wrapper for legacy Ant plus Ivy dependency management",
+  "description": "ReqPack Lua wrapper plugin for legacy Ant projects using a plugin-owned synthetic Ant and Ivy workspace with shared cache and tracked Maven-style dependencies.",
+  "license": "MIT"
+}
